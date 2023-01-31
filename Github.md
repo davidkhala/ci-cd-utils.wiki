@@ -27,3 +27,8 @@ Badge
 
 ### [Self-host runner](https://docs.github.com/en/actions/hosting-your-own-runners/about-self-hosted-runners)
 1. Settings -> Actions -> Add runner
+
+### Self-lift OpenSource projects
+- https://github.com/actions/checkout
+- https://github.com/actions/virtual-environments
+  - Github hosted runner
