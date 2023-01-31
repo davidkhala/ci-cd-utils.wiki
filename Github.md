@@ -9,7 +9,8 @@
     - [No way to migrate](https://developer.github.com/v4/guides/migrating-from-rest/)
 
 ## Github Workflow
-
+Badge
+- Repository tab `Actions` -> Select a workflow (listed at left) -> [Create status badge] button (upper-right of workflow details) -> Event: default
 ### Github Cloud hosts runner
 
 - [hardware](https://docs.github.com/en/actions/using-github-hosted-runners/about-github-hosted-runners#supported-runners-and-hardware-resources)
