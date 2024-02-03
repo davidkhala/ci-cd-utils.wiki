@@ -1,6 +1,7 @@
 # SonarLint
 SonarLint takes linting to another level empowering you to find & fix issues in real time.
 - Free as IDE (VSCode, JetBrain) Plugins
+- Very compute resource consuming on IDE open-up
 # SonarQube
 # SonarCloud
 # Concepts
