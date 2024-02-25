@@ -1,4 +1,3 @@
-# Github Workflow
 Badge
 - Repository tab `Actions` -> Select a workflow (listed at left) -> [Create status badge] button (upper-right of workflow details) -> Event: default
 ## Github Cloud hosts runner
