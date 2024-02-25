@@ -24,7 +24,7 @@ Badge
     - 14 GB of SSD disk space
   - The GitHub-hosted runner application is a fork of the Azure Pipelines Agent. Inbound ICMP packets are blocked for all Azure virtual machines, so ping or traceroute commands might not work. 
   - To get a list of IP address ranges that GitHub Actions uses for GitHub-hosted runners, you can use the GitHub REST API. The list of GitHub Actions IP addresses returned by the API is updated once a week.
-
+- [GitHub runners are placed in Azure. Ping doesn't work in azure by design.](https://github.com/actions/runner-images/issues/1519#issuecomment-683790054)
 ### [Self-host runner](https://docs.github.com/en/actions/hosting-your-own-runners/about-self-hosted-runners)
 1. Settings -> Actions -> Add runner
 
