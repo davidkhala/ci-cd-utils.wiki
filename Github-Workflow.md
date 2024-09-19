@@ -1,7 +1,13 @@
-Badge
+# Badge
 - Repository tab `Actions` -> Select a workflow (listed at left) -> [Create status badge] button (upper-right of workflow details) -> Event: default
-## Github Cloud hosts runner
 
+# actions
+action.yaml
+- [branding cheatsheet](https://github.com/haya14busa/github-action-brandings)
+
+# Runner
+## Github Cloud hosts runner
+- [Self-lift source](https://github.com/actions/virtual-environments)
 - [hardware](https://docs.github.com/en/actions/using-github-hosted-runners/about-github-hosted-runners#supported-runners-and-hardware-resources)
   - Hardware specification for Windows and Linux virtual machines: [`Standard_DS2_v2` in Microsoft Azure](https://docs.microsoft.com/en-us/azure/virtual-machines/dv2-dsv2-series#dsv2-series)
     - 2-core CPU
@@ -18,7 +24,5 @@ Badge
 ## [Self-host runner](https://docs.github.com/en/actions/hosting-your-own-runners/about-self-hosted-runners)
 1. Settings -> Actions -> Add runner
 
-## Self-lift OpenSource projects
-- https://github.com/actions/checkout
-- https://github.com/actions/virtual-environments
-  - Github hosted runner
+
+
