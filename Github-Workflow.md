@@ -1,8 +1,8 @@
 # Badge
 - Repository tab `Actions` -> Select a workflow (listed at left) -> [Create status badge] button (upper-right of workflow details) -> Event: default
 
-# actions
-action.yaml
+# Actions
+`action.yaml`
 - [branding cheatsheet](https://github.com/haya14busa/github-action-brandings)
 
 # Runner
